@@ -1,0 +1,48 @@
+canonical_identifier: bkk:krp/KR6a0030/v1
+canonical_location: https://kanripo.org/bkk/KR6a0030/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 薩鉢多酥哩踰捺野經
+  identifiers:
+    alt_id:
+    - T01n0030
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T01/T01n0030.xml
+    old_id: T01n0030
+  edition:
+    short: bkk
+editions:
+- short: 明
+  label: 明
+  source_xml_id: wit1
+- short: 宋
+  label: 宋
+  source_xml_id: wit2
+- short: 元
+  label: 元
+  source_xml_id: wit3
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6a0030_000.yaml, hash: 'sha256:75702ca94dfcdc54a0579fa32fcd2ae481923412919038c4901614bbc31b7bb6'}
+  - {seq: 1, filename: KR6a0030_001.yaml, hash: 'sha256:42da7208e187ad05bb56ca4f0c55c1ae973b5f48d246d68e2524482b61ea59ed'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6a0030_001.markers.yaml, hash: 'sha256:9cf7fdc296acc519da399b27cb0c04b63cd1f3ba9adfd90429bdd87fb6f32c3c'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6a0030_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 1506
+  label: 佛說薩鉢多酥哩踰捺野經
+  type: juan
+  level: 1
+hash: sha256:4ceb0b9d0cd63617caa08ca62237a3e2ce76a488830858fc0549fe66cf0ed91b
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
