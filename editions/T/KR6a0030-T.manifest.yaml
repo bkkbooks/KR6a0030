@@ -22,7 +22,7 @@ assets:
   - {seq: 0, filename: KR6a0030_000-T.yaml, hash: 'sha256:75702ca94dfcdc54a0579fa32fcd2ae481923412919038c4901614bbc31b7bb6'}
   - {seq: 1, filename: KR6a0030_001-T.yaml, hash: 'sha256:a7d668a003d1e1576a28b57c7f821c73b36bcb81cc58ff8525fed7e0eb4808cb'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6a0030_000-T.markers.yaml, hash: 'sha256:ef5818df69483a04b8deb6c1ea376bba79121893e8c442ff1cc744a33eb0d4f1'}
+  - {seq: 0, role: markers, filename: assets/KR6a0030_000-T.markers.yaml, hash: 'sha256:c59e9d4f316a3b2b7375d892cc484fc55f5678a6fe47855e6265d85ef303515a'}
   - {seq: 1, role: markers, filename: assets/KR6a0030_001-T.markers.yaml, hash: 'sha256:d509689d6afcb48b61591041c4f3d3fa2d3234a4c1c71640a945c9c5396dde41'}
 table_of_contents:
 - ref:
@@ -35,4 +35,4 @@ table_of_contents:
   label: 佛說薩鉢多酥哩踰捺野經
   type: juan
   level: 1
-hash: sha256:14b5a1e7b9dbe030f25d83de9138f89e9741c968b1516816b8b55f8228a04fce
+hash: sha256:f29a23a12fb28fba375ceff3172109d4fe189e0cfd22a841212103f8af4e55e6
